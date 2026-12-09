@@ -199,6 +199,4 @@ Replace default configuration with:
   }
 ]
 
----
-
 
